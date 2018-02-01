@@ -6,7 +6,8 @@ Feel free to contribute
 # Main Page
 
 ### Header
-In the header there is the following information
+In the header there is the following information:
+
 Left:
 * loB: [UNKNOWN]
 * Last time the sensor sent data
